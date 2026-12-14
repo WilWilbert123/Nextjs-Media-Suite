@@ -11,7 +11,7 @@ export function useMediaEngine() {
   const [progress, setProgress] = useState(0);
   const [error, setError] = useState<string | null>(null);
 
-  // Initialize engine on mount (or lazily when needed)
+  // Initialize engine on mount (or lazily when needed hehe)
   useEffect(() => {
     let mounted = true;
     getFFmpeg()
