@@ -16,7 +16,7 @@ interface FileUploaderProps {
 export function FileUploader({
   onFileSelect,
   accept = "image/*,video/*",
-  maxSizeMB = 1000, // Client side hard limit (1GB)
+  maxSizeMB = 1000, // Client side hard limit (1GB) hehe
   className,
   multiple = false,
   description = "Supports MP4, WebM, GIF, PNG, WebP",
