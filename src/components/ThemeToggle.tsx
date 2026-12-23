@@ -13,7 +13,7 @@ export function ThemeToggle() {
   }, []);
 
   if (!mounted) {
-    return <div className="h-9 w-9" />; // Placeholder hehe hehe hehe
+    return <div className="h-9 w-9" />; // Placeholder hehe hehe hehe hehe
   }
 
   return (
